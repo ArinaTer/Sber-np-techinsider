@@ -1,0 +1,280 @@
+/*!*******************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[0].use[1]!./node_modules/sass-loader/dist/cjs.js!./src/styles/main.scss ***!
+  \*******************************************************************************************************************************************/
+@font-face {
+  font-family: SBSansCondMono-Regular;
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  src: url(../../assets/fonts/SBSansCondMono-Regular.woff2) format("woff2"), url(../../assets/fonts/SBSansCondMono-Regular.woff) format("woff"), url(../../assets/fonts/SBSansCondMono-Regular.ttf) format("truetype");
+}
+@font-face {
+  font-family: SBSansCondMono-Bold;
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url(../../assets/fonts/SBSansCondMono-Bold.woff2) format("woff2"), url(../../assets/fonts/SBSansCondMono-Bold.woff) format("woff"), url(../../assets/fonts/SBSansCondMono-Bold.ttf) format("truetype");
+}
+@font-face {
+  font-family: SBSansDisplay-SemiBold;
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url(../../assets/fonts/SBSansDisplay-SemiBold.woff2) format("woff2"), url(../../assets/fonts/SBSansDisplay-SemiBold.woff) format("woff"), url(../../assets/fonts/SBSansDisplay-SemiBold.ttf) format("truetype");
+}
+@font-face {
+  font-family: SBSansText-Regular;
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  src: url(../../assets/fonts/SBSansText-Regular.woff2) format("woff2"), url(../../assets/fonts/SBSansText-Regular.woff) format("woff"), url(../../assets/fonts/SBSansText-Regular.ttf) format("truetype");
+}
+@font-face {
+  font-family: SBSansText-Medium;
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url(../../assets/fonts/SBSansText-Medium.woff2) format("woff2"), url(../../assets/fonts/SBSansText-Medium.woff) format("woff"), url(../../assets/fonts/SBSansText-Medium.ttf) format("truetype");
+}
+@font-face {
+  font-family: SBSansText-SemiBold;
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url(../../assets/fonts/SBSansText-Semibold.woff2) format("woff2"), url(../../assets/fonts/SBSansText-Semibold.woff) format("woff"), url(../../assets/fonts/SBSansText-Semibold.ttf) format("truetype");
+}
+html,
+body {
+  height: 100%;
+}
+
+html {
+  box-sizing: border-box;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  scroll-behavior: smooth;
+  font-size: 62.5%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizelegibility;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  border: none;
+  background: none;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+textarea {
+  resize: vertical;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border: 0;
+  vertical-align: top;
+}
+
+:where(figure, blockquote) {
+  margin: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #999;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #777;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+body {
+  font-family: SBSansCondMono-Regular, monospace;
+  font-size: clamp(1.4rem, 0.83vw, 1.6rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  overflow-x: hidden;
+  color: #F8F3E1;
+  background: linear-gradient(180deg, #14171B 0%, #11111E 100%);
+}
+body.hidden {
+  overflow: hidden;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 1120px;
+  width: 100%;
+  position: relative;
+}
+.headline {
+  font-family: SBSansDisplay-SemiBold, "Helvetica Neue", Arial, sans-serif;
+  line-height: 0.8;
+  font-size: clamp(6.1rem, 3.25vw, 20rem);
+  background: linear-gradient(288.29deg, #18d8a1 58.83%, #23d3ba 92.84%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.big-text {
+  font-family: SBSansText-SemiBold, "Helvetica Neue", Arial, sans-serif;
+  font-size: clamp(1.8rem, 2.34vw, 4.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+@media (max-width: 576.98px) {
+  .big-text {
+    line-height: 1.18;
+  }
+}
+.big-text {
+  background: linear-gradient(117.24deg, #18d8a1 7.95%, #23d3ba 66.99%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text3 {
+  font-family: SBSansDisplay-SemiBold, "Helvetica Neue", Arial, sans-serif;
+  font-size: clamp(3.2rem, 2.08vw, 4rem);
+  line-height: 1;
+}
+@media (max-width: 375.98px) {
+  .text3 {
+    font-size: 4rem;
+  }
+}
+.text3 {
+  color: #20D4B4;
+}
+
+.text2 {
+  font-family: SBSansText-SemiBold, "Helvetica Neue", Arial, sans-serif;
+  font-size: clamp(1.8rem, 1.88vw, 2.4rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+@media (max-width: 650.98px) {
+  .text2 {
+    font-size: 1.6rem;
+  }
+}
+.text2 {
+  background: linear-gradient(137.33deg, #18D8A1 19.99%, #23D3BA 76.02%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-1-1-med {
+  font-family: SBSansText-SemiBold, "Helvetica Neue", Arial, sans-serif;
+  font-size: clamp(1.4rem, 0.78vw, 1.6rem);
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+}
+@media (max-width: 650.98px) {
+  .text-1-1-med {
+    font-size: 1.4rem;
+  }
+}
+@media (max-width: 375.98px) {
+  .text-1-1-med {
+    font-size: 1.6rem;
+  }
+}
+.text-1-1-med {
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text1 {
+  font-family: SBSansCondMono-Regular, monospace;
+  font-size: clamp(1.4rem, 0.83vw, 1.6rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.tag {
+  font-family: SBSansCondMono-Regular, monospace;
+  font-size: clamp(1.2rem, 0.73vw, 1.4rem);
+  line-height: 1.2;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.header {
+  padding-top: 2.7rem;
+}
+.header__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header__left {
+  max-width: 7.7rem;
+  width: 100%;
+  height: auto;
+}
+.header__logo {
+  width: 100%;
+  height: 100%;
+}
+.header__right {
+  max-width: 16.3rem;
+  width: 100%;
+  height: auto;
+}
+.header__award {
+  width: 100%;
+  height: 100%;
+}
