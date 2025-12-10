@@ -1,0 +1,81 @@
+@use "../utils/utils" as *;
+
+body {
+  @include text1;
+  overflow-x: hidden;
+  color: $white;
+  background: $bg-gradient;
+
+  &.hidden {
+    overflow: hidden;
+  }
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 1120px;
+  width: 100%;
+  position: relative;
+
+  @include media(1440.98, "max") {
+  }
+
+  @include media(992.98, "max") {
+  }
+
+  @include media(576.98, "max") {
+  }
+}
+
+.headline {
+  @include headline1;
+  background: linear-gradient(288.29deg, #18d8a1 58.83%, #23d3ba 92.84%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.big-text {
+  @include big-text;
+
+  background: linear-gradient(117.24deg, #18d8a1 7.95%, #23d3ba 66.99%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text3 {
+  @include text3;
+  color: $green;
+}
+
+.text2 {
+  @include text2;
+
+  background: $gradient6;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-1-1-med {
+  @include text-1-1-med;
+
+  // background: $gradient2;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text1 {
+  @include text1;
+}
+
+.tag {
+  @include tag;
+
+  // background: $gradient4;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

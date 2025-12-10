@@ -1,0 +1,39 @@
+@use "../utils/utils" as *;
+@use "../components/components" as *;
+
+.header {
+  padding-top: 2.7rem;
+
+  // .header__wrapper
+  &__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  // .header__left
+  &__left {
+    max-width: 7.7rem;
+    width: 100%;
+    height: auto;
+  }
+
+  // .header__logo
+  &__logo {
+    width: 100%;
+    height: 100%;
+  }
+
+  // .header__right
+  &__right {
+    max-width: 16.3rem;
+    width: 100%;
+    height: auto;
+  }
+
+  // .header__award
+  &__award {
+    width: 100%;
+    height: 100%;
+  }
+}

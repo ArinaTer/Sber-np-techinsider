@@ -1,0 +1,64 @@
+@use "../mixins/font-face" as *;
+
+
+// SB Sans Cond Mono
+@include font-face(
+  "SBSansCondMono-Regular",
+  "../assets/fonts/SB-Sans/Cond-Mono/SBSansCondMono-Regular"
+);
+@include font-face(
+  "SBSansCondMono-Bold",
+  "../assets/fonts/SB-Sans/Cond-Mono/SBSansCondMono-Bold",
+  700
+);
+
+// SB Sans Display
+@include font-face(
+  "SBSansDisplay-SemiBold",
+  "../assets/fonts/SB-Sans/Display/SBSansDisplay-SemiBold",
+  600
+);
+
+// SB Sans Text
+@include font-face(
+  "SBSansText-Regular",
+  "../assets/fonts/SB-Sans/Text/SBSansText-Regular"
+);
+@include font-face(
+  "SBSansText-Medium",
+  "../assets/fonts/SB-Sans/Text/SBSansText-Medium",
+  500
+);
+@include font-face(
+  "SBSansText-SemiBold",
+  "../assets/fonts/SB-Sans/Text/SBSansText-Semibold",
+  600
+);
+
+
+// SB Sans Cond Mono
+@mixin sbsans-cond-mono-regular {
+  font-family: SBSansCondMono-Regular, monospace;
+}
+
+@mixin sbsans-cond-mono-bold {
+  font-family: SBSansCondMono-Bold, monospace;
+}
+
+// SB Sans Display
+@mixin sbsans-display-semibold {
+  font-family: SBSansDisplay-SemiBold, "Helvetica Neue", Arial, sans-serif;
+}
+
+// SB Sans Text
+@mixin sbsans-text-regular {
+  font-family: SBSansText-Regular, "Helvetica Neue", Arial, sans-serif;
+}
+
+@mixin sbsans-text-medium {
+  font-family: SBSansText-Medium, "Helvetica Neue", Arial, sans-serif;
+}
+
+@mixin sbsans-text-semibold {
+  font-family: SBSansText-SemiBold, "Helvetica Neue", Arial, sans-serif;
+}

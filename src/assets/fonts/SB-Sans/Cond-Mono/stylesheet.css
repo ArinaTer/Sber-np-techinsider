@@ -1,0 +1,19 @@
+@font-face {
+  font-family: "SB Sans Cond Mono";
+  src: url("./SBSansCondMono-Regular.woff2") format("woff2"),
+    url("./SBSansCondMono-Regular.woff") format("woff"),
+    url("./SBSansCondMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SB Sans Cond Mono";
+  src: url("./SBSansCondMono-Bold.woff2") format("woff2"),
+    url("./SBSansCondMono-Bold.woff") format("woff"),
+    url("./SBSansCondMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

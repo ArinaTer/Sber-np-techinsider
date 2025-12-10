@@ -1,0 +1,71 @@
+@use "../utils/fonts" as *;
+@use "../utils/variables" as *;
+@use "./breakpoints" as *;
+
+// Desktop
+
+@mixin headline1 {
+  @include sbsans-display-semibold;
+  line-height: 0.8;
+  font-size: clamp(6.1rem, 3.25vw, 20rem);
+}
+
+@mixin big-text {
+  @include sbsans-text-semibold;
+  font-size: clamp(1.8rem, 2.34vw, 4.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+
+  @include media(576.98, "max") {
+    line-height: 1.18;
+  }
+}
+
+@mixin text3 {
+  @include sbsans-display-semibold;
+  font-size: clamp(3.2rem, 2.08vw, 4rem);
+  line-height: 1;
+
+  @include media(375.98, "max") {
+    font-size: 4rem;
+  }
+}
+
+@mixin text2 {
+  @include sbsans-text-semibold;
+  font-size: clamp(1.8rem, 1.88vw, 2.4rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+
+  @include media(650.98, "max") {
+    font-size: 1.6rem;
+  }
+}
+
+@mixin text-1-1-med {
+  @include sbsans-text-semibold;
+  font-size: clamp(1.4rem, 0.78vw, 1.6rem);
+  line-height: 1.18;
+  letter-spacing: -0.01em;
+
+  @include media(650.98, "max") {
+    font-size: 1.4rem;
+  }
+
+  @include media(375.98, "max") {
+    font-size: 1.6rem;
+  }
+}
+
+@mixin text1 {
+  @include sbsans-cond-mono-regular;
+  font-size: clamp(1.4rem, 0.83vw, 1.6rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+@mixin tag {
+  @include sbsans-cond-mono-regular;
+  font-size: clamp(1.2rem, 0.73vw, 1.4rem);
+  line-height: 1.2;
+}

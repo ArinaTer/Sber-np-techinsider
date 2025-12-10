@@ -1,0 +1,29 @@
+@font-face {
+  font-family: "SB Sans Text";
+  src: url("./SBSansText-Regular.woff2") format("woff2"),
+    url("./SBSansText-Regular.woff") format("woff"),
+    url("./SBSansText-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SB Sans Text";
+  src: url("./SBSansText-Medium.woff2") format("woff2"),
+    url("./SBSansText-Medium.woff") format("woff"),
+    url("./SBSansText-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SB Sans Text";
+  src: url("./SBSansText-Semibold.woff2") format("woff2"),
+    url("./SBSansText-Semibold.woff") format("woff"),
+    url("./SBSansText-Semibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
